@@ -1,11 +1,14 @@
-# 07 – IT Knowledge Base (DE/EN)
+<p align="center"><img src="assets/banner.svg" alt="IT Knowledge Base" width="100%"></p>
 
-> 🇩🇪 **Kurzfassung:** Eine Wissensdatenbank für die fiktive *NordLicht Handel GmbH*: **7 Anleitungen für Anwenderinnen und Anwender auf Deutsch** (einfache Sprache, Schritt für Schritt) und **3 technische Runbooks auf Englisch** für den Service Desk. Jeder Artikel ist aus einem echten Ticketmuster aus [Projekt 06](https://github.com/BigDougCed/06-helpdesk-ticketing-zammad) entstanden und folgt einer festen Vorlage.
+<p align="center"><img src="https://img.shields.io/badge/Docs-000000?style=flat-square&logo=markdown&logoColor=white" alt="Docs"> <img src="https://img.shields.io/badge/ITIL_4-4B2C83?style=flat-square" alt="ITIL 4"> <img src="https://img.shields.io/badge/Deutsch-000000?style=flat-square" alt="Deutsch"> <img src="https://img.shields.io/badge/English-012169?style=flat-square" alt="English"></p>
+
+> [!NOTE]
+> **Kurzfassung (DE):** Eine Wissensdatenbank für die fiktive *NordLicht Handel GmbH*: **7 Anleitungen für Anwenderinnen und Anwender auf Deutsch** (einfache Sprache, Schritt für Schritt) und **3 technische Runbooks auf Englisch** für den Service Desk. Jeder Artikel ist aus einem echten Ticketmuster aus [Projekt 06](https://github.com/BigDougCed/06-helpdesk-ticketing-zammad) entstanden und folgt einer festen Vorlage.
 
 ## Why a knowledge base?
 Good documentation means fewer repeat tickets (users can help themselves) and faster, consistent fixes (every agent follows the same steps). Writing clearly for non-technical people is one of the most important service desk skills.
 
-## 📘 End-user guides (German)
+## End-user guides (German)
 | ID | Article | From ticket |
 |---|---|---|
 | KB-DE-01 | [Erste Schritte: Ihr erster Arbeitstag](de/KB-DE-01-erste-schritte.md) | REQ-1006 |
@@ -16,14 +19,14 @@ Good documentation means fewer repeat tickets (users can help themselves) and fa
 | KB-DE-06 | [Kein Ton oder Mikrofon in Teams](de/KB-DE-06-teams-ton.md) | INC-1011 |
 | KB-DE-07 | [Beamer oder Bildschirm verbinden](de/KB-DE-07-beamer-verbinden.md) | INC-1015 |
 
-## 🛠️ Technician runbooks (English)
+## Technician runbooks (English)
 | ID | Article | From ticket |
 |---|---|---|
 | KB-EN-01 | [Finding the source of an AD account lockout](en/KB-EN-01-account-lockout-source.md) | INC-1001 |
 | KB-EN-02 | [Clearing a stuck print queue](en/KB-EN-02-stuck-print-queue.md) | INC-1003 |
 | KB-EN-03 | [BitLocker recovery key lookup (with identity check)](en/KB-EN-03-bitlocker-recovery.md) | INC-1013 |
 
-## ✍️ Writing rules I follow
+## Writing rules I follow
 | Rule | Example |
 |---|---|
 | One task per article, title = the user's problem | „Outlook startet nicht" instead of "OST corruption" |
@@ -36,12 +39,13 @@ Good documentation means fewer repeat tickets (users can help themselves) and fa
 
 Template: [`templates/kb-template.md`](templates/kb-template.md)
 
-## ✅ Proof
+## Lab evidence
 - [ ] Articles imported into the Zammad knowledge base (public for end users, internal for runbooks) → `screenshots/zammad-kb.png`
 - [ ] Article linked from a ticket reply → `screenshots/kb-in-ticket.png`
 
-## 🧰 Skills shown
+## Skills shown
 Technical writing in German and English · end-user communication · runbooks · knowledge management (ITIL) · Zammad knowledge base
 
 ---
-← [06 Help desk](https://github.com/BigDougCed/06-helpdesk-ticketing-zammad) · [Portfolio](https://github.com/BigDougCed) · [08 Network lab](https://github.com/BigDougCed/08-network-lab-packet-tracer) →
+
+<p align="center"><sub><a href="https://github.com/BigDougCed/06-helpdesk-ticketing-zammad">06 Help desk</a> &nbsp;·&nbsp; <a href="https://github.com/BigDougCed">Portfolio</a> &nbsp;·&nbsp; <a href="https://github.com/BigDougCed/08-network-lab-packet-tracer">08 Network lab</a></sub></p>
