@@ -1,0 +1,47 @@
+# 07 – IT Knowledge Base (DE/EN)
+
+> 🇩🇪 **Kurzfassung:** Eine Wissensdatenbank für die fiktive *NordLicht Handel GmbH*: **7 Anleitungen für Anwenderinnen und Anwender auf Deutsch** (einfache Sprache, Schritt für Schritt) und **3 technische Runbooks auf Englisch** für den Service Desk. Jeder Artikel ist aus einem echten Ticketmuster aus [Projekt 06](https://github.com/BigDougCed/06-helpdesk-ticketing-zammad) entstanden und folgt einer festen Vorlage.
+
+## Why a knowledge base?
+Good documentation means fewer repeat tickets (users can help themselves) and faster, consistent fixes (every agent follows the same steps). Writing clearly for non-technical people is one of the most important service desk skills.
+
+## 📘 End-user guides (German)
+| ID | Article | From ticket |
+|---|---|---|
+| KB-DE-01 | [Erste Schritte: Ihr erster Arbeitstag](de/KB-DE-01-erste-schritte.md) | REQ-1006 |
+| KB-DE-02 | [Outlook startet nicht oder stürzt ab](de/KB-DE-02-outlook-startet-nicht.md) | INC-1002 |
+| KB-DE-03 | [Netzlaufwerk fehlt oder ist rot durchgestrichen](de/KB-DE-03-netzlaufwerk.md) | INC-1004, INC-1005 |
+| KB-DE-04 | [Neues Handy: Microsoft Authenticator umziehen](de/KB-DE-04-authenticator-neues-handy.md) | INC-1007 |
+| KB-DE-05 | [Verdächtige E-Mail erhalten: Was tun?](de/KB-DE-05-verdaechtige-email.md) | INC-1008 |
+| KB-DE-06 | [Kein Ton oder Mikrofon in Teams](de/KB-DE-06-teams-ton.md) | INC-1011 |
+| KB-DE-07 | [Beamer oder Bildschirm verbinden](de/KB-DE-07-beamer-verbinden.md) | INC-1015 |
+
+## 🛠️ Technician runbooks (English)
+| ID | Article | From ticket |
+|---|---|---|
+| KB-EN-01 | [Finding the source of an AD account lockout](en/KB-EN-01-account-lockout-source.md) | INC-1001 |
+| KB-EN-02 | [Clearing a stuck print queue](en/KB-EN-02-stuck-print-queue.md) | INC-1003 |
+| KB-EN-03 | [BitLocker recovery key lookup (with identity check)](en/KB-EN-03-bitlocker-recovery.md) | INC-1013 |
+
+## ✍️ Writing rules I follow
+| Rule | Example |
+|---|---|
+| One task per article, title = the user's problem | „Outlook startet nicht" instead of "OST corruption" |
+| Formal "Sie" for end users, short sentences | „Klicken Sie auf **Start**." |
+| Numbered steps, one action per step, UI names in **bold** | 3. Klicken Sie auf **Profile anzeigen**. |
+| Say what the user should see after a step | „Es öffnet sich ein Fenster ‚Mail'." |
+| Always end with "Hat es nicht geklappt?" and how to reach IT | Ticket portal, phone extension |
+| Runbooks: prerequisites, commands to copy, expected output, escalation | |
+| Metadata: ID, audience, last reviewed, owner | Reviewed every 6 months |
+
+Template: [`templates/kb-template.md`](templates/kb-template.md)
+
+## ✅ Proof
+- [ ] Articles imported into the Zammad knowledge base (public for end users, internal for runbooks) → `screenshots/zammad-kb.png`
+- [ ] Article linked from a ticket reply → `screenshots/kb-in-ticket.png`
+
+## 🧰 Skills shown
+Technical writing in German and English · end-user communication · runbooks · knowledge management (ITIL) · Zammad knowledge base
+
+---
+← [06 Help desk](https://github.com/BigDougCed/06-helpdesk-ticketing-zammad) · [Portfolio](https://github.com/BigDougCed) · [08 Network lab](https://github.com/BigDougCed/08-network-lab-packet-tracer) →
