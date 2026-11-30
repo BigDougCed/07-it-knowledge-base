@@ -2,6 +2,10 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Docs-000000?style=flat-square&logo=markdown&logoColor=white" alt="Docs"> <img src="https://img.shields.io/badge/ITIL_4-4B2C83?style=flat-square" alt="ITIL 4"> <img src="https://img.shields.io/badge/Deutsch-000000?style=flat-square" alt="Deutsch"> <img src="https://img.shields.io/badge/English-012169?style=flat-square" alt="English"></p>
 
+> [!IMPORTANT]
+> **Status: in progress.** The design and documentation are prepared, but this project is not built in my lab yet. I'm adding real results and screenshots as I complete each part (target: December 2026).
+> *DE: In Arbeit – Ergebnisse und Screenshots folgen.*
+
 > [!NOTE]
 > **Kurzfassung (DE):** Eine Wissensdatenbank für die fiktive *Northwind Handel GmbH*: **7 Anleitungen für Anwenderinnen und Anwender auf Deutsch** (einfache Sprache, Schritt für Schritt) und **3 technische Runbooks auf Englisch** für den Service Desk. Jeder Artikel ist aus einem echten Ticketmuster aus [Projekt 06](https://github.com/BigDougCed/06-helpdesk-ticketing-zammad) entstanden und folgt einer festen Vorlage.
 
