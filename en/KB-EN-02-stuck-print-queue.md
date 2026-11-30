@@ -4,7 +4,7 @@
 |---|---|---|---|
 | KB-EN-02 | Service desk (1st/2nd level) | 2026-11-20 | IT Service Desk |
 
-**Applies to:** Windows print server DC01 / local printers on Windows 11 · **Rights:** local admin on the print server · **Time:** 5–15 min
+**Applies to:** Windows print server NW-DC01 / local printers on Windows 11 · **Rights:** local admin on the print server · **Time:** 5–15 min
 
 ## Symptoms
 Jobs stay in the queue with *Error – Printing* or *Deleting*, nothing prints, other jobs pile up behind the first one.
@@ -16,14 +16,14 @@ Jobs stay in the queue with *Error – Printing* or *Deleting*, nothing prints, 
 
 ## 2. Check the queue
 ```powershell
-Get-PrintJob -ComputerName DC01 -PrinterName 'LAGER-MFP01' |
+Get-PrintJob -ComputerName NW-DC01 -PrinterName 'LAGER-MFP01' |
   Select-Object Id, DocumentName, UserName, JobStatus, TotalPages, @{ n = 'MB'; e = { [math]::Round($_.Size / 1MB, 1) } }
 ```
 A single very large job (100+ MB) at the top is the usual culprit.
 
 ## 3. Remove the blocking job
 ```powershell
-Remove-PrintJob -ComputerName DC01 -PrinterName 'LAGER-MFP01' -ID <id>
+Remove-PrintJob -ComputerName NW-DC01 -PrinterName 'LAGER-MFP01' -ID <id>
 ```
 
 ## 4. If the job won't delete: restart the spooler and clear spool files

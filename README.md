@@ -3,7 +3,7 @@
 <p align="center"><img src="https://img.shields.io/badge/Docs-000000?style=flat-square&logo=markdown&logoColor=white" alt="Docs"> <img src="https://img.shields.io/badge/ITIL_4-4B2C83?style=flat-square" alt="ITIL 4"> <img src="https://img.shields.io/badge/Deutsch-000000?style=flat-square" alt="Deutsch"> <img src="https://img.shields.io/badge/English-012169?style=flat-square" alt="English"></p>
 
 > [!NOTE]
-> **Kurzfassung (DE):** Eine Wissensdatenbank für die fiktive *NordLicht Handel GmbH*: **7 Anleitungen für Anwenderinnen und Anwender auf Deutsch** (einfache Sprache, Schritt für Schritt) und **3 technische Runbooks auf Englisch** für den Service Desk. Jeder Artikel ist aus einem echten Ticketmuster aus [Projekt 06](https://github.com/BigDougCed/06-helpdesk-ticketing-zammad) entstanden und folgt einer festen Vorlage.
+> **Kurzfassung (DE):** Eine Wissensdatenbank für die fiktive *Northwind Handel GmbH*: **7 Anleitungen für Anwenderinnen und Anwender auf Deutsch** (einfache Sprache, Schritt für Schritt) und **3 technische Runbooks auf Englisch** für den Service Desk. Jeder Artikel ist aus einem echten Ticketmuster aus [Projekt 06](https://github.com/BigDougCed/06-helpdesk-ticketing-zammad) entstanden und folgt einer festen Vorlage.
 
 ## Why a knowledge base?
 Good documentation means fewer repeat tickets (users can help themselves) and faster, consistent fixes (every agent follows the same steps). Writing clearly for non-technical people is one of the most important service desk skills.

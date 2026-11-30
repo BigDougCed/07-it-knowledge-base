@@ -4,7 +4,7 @@
 |---|---|---|---|
 | KB-EN-01 | Service desk (1st/2nd level) | 2026-11-20 | IT Service Desk |
 
-**Applies to:** on-prem Active Directory (`corp.nordlicht.internal`) · **Rights:** read access to the Security log on DCs (Event Log Readers) · **Time:** 10–20 min
+**Applies to:** on-prem Active Directory (`corp.northwind.internal`) · **Rights:** read access to the Security log on DCs (Event Log Readers) · **Time:** 10–20 min
 
 ## When to use
 A user is locked out **repeatedly** (several times a day or every morning). Unlocking alone only treats the symptom.

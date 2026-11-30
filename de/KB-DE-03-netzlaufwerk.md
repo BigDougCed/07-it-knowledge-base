@@ -11,7 +11,7 @@ Im Explorer unter **Dieser PC** fehlt ein Laufwerk, oder es ist mit einem **rote
 
 ## Lösung 1: Sind Sie im Firmennetz?
 Die Laufwerke funktionieren nur **im Büro** oder mit **VPN**.
-1. Unten rechts auf das Netzwerksymbol klicken: Sind Sie mit **NordLicht-Office** oder per Kabel verbunden?
+1. Unten rechts auf das Netzwerksymbol klicken: Sind Sie mit **Northwind-Office** oder per Kabel verbunden?
 2. Im Homeoffice: Starten Sie zuerst die **VPN-Verbindung**.
 
 ## Lösung 2: Ab- und wieder anmelden
@@ -31,4 +31,4 @@ Manchmal verbindet sich Windows erst beim Öffnen. Doppelklicken Sie auf das Lau
 Ticket im IT-Portal oder Durchwahl **-200**. Bitte angeben: welches Laufwerk, seit wann, im Büro oder Homeoffice. Arbeiten Kolleginnen/Kollegen normal?
 
 ---
-*Technician notes:* `ipconfig /all` (DNS must be 10.10.10.10), `nslookup dc01`, `whoami /groups` (GG_ group present?), `gpresult /r` (U_Drive_Mappings applied?). Related: INC-1004 (manual DNS), INC-1005 (missing group).
+*Technician notes:* `ipconfig /all` (DNS must be 10.10.10.10), `nslookup nw-dc01`, `whoami /groups` (GG_ group present?), `gpresult /r` (U_Drive_Mappings applied?). Related: INC-1004 (manual DNS), INC-1005 (missing group).

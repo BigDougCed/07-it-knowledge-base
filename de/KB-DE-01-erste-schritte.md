@@ -6,15 +6,15 @@
 
 **Gilt für:** Firmen-Laptop mit Windows 11, Microsoft 365 · **Dauer:** ca. 20 Minuten
 
-Herzlich willkommen bei der NordLicht Handel GmbH! Diese Anleitung hilft Ihnen, Ihren Laptop und Ihr Konto einzurichten.
+Herzlich willkommen bei der Northwind Handel GmbH! Diese Anleitung hilft Ihnen, Ihren Laptop und Ihr Konto einzurichten.
 
 ## Das brauchen Sie
 - Ihren Laptop (mit Netzteil)
-- Ihren **Benutzernamen** (z. B. `anna.schmidt@nordlicht-lab.onmicrosoft.com`) und das **vorläufige Kennwort**: Beides hat Ihnen Ihre Führungskraft gegeben
+- Ihren **Benutzernamen** (z. B. `anna.schmidt@northwind-lab.onmicrosoft.com`) und das **vorläufige Kennwort**: Beides hat Ihnen Ihre Führungskraft gegeben
 - Ihr **Smartphone** (dienstlich oder privat)
 
 ## Schritt 1: Laptop einschalten und anmelden
-1. Schalten Sie den Laptop ein und verbinden Sie ihn mit dem WLAN **NordLicht-Office** (Kennwort hängt im Büro aus) oder per Netzwerkkabel.
+1. Schalten Sie den Laptop ein und verbinden Sie ihn mit dem WLAN **Northwind-Office** (Kennwort hängt im Büro aus) oder per Netzwerkkabel.
 2. Melden Sie sich mit Ihrem Benutzernamen und dem vorläufigen Kennwort an.
 3. Sie werden aufgefordert, ein **neues Kennwort** zu wählen: mindestens 12 Zeichen. Tipp: Eine Passphrase wie „Kaffee-Erfurt-Regen-42" ist sicher und leicht zu merken.
    → Der Laptop richtet sich jetzt automatisch ein. Das kann bis zu 30 Minuten dauern. Bitte nicht ausschalten.
