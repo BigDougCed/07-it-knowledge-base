@@ -32,7 +32,7 @@ Klicken Sie in der Besprechung oben auf **Mehr (…) › Einstellungen › Gerä
 Teams unten rechts im Infobereich mit Rechtsklick **Beenden** und neu öffnen.
 
 ## Hat es nicht geklappt?
-Ticket oder Durchwahl **-200**. Für eine wichtige Besprechung: Sie können sich mit dem Handy per Telefon einwählen (Nummer steht in der Einladung).
+Ticket oder Durchwahl **-100**. Für eine wichtige Besprechung: Sie können sich mit dem Handy per Telefon einwählen (Nummer steht in der Einladung).
 
 ---
 *Technician notes:* if several users are affected → Teams service health (M365 admin center). New Teams reset: Settings › Apps › Microsoft Teams › Advanced options › Reset. Related: INC-1011.

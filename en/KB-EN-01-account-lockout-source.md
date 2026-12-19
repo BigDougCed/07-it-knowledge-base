@@ -2,7 +2,7 @@
 
 | ID | Audience | Last reviewed | Owner |
 |---|---|---|---|
-| KB-EN-01 | Service desk (1st/2nd level) | 2026-11-20 | IT Service Desk |
+| KB-EN-01 | Service desk (1st/2nd level) | 2026-12-19 | IT Service Desk |
 
 **Applies to:** on-prem Active Directory (`corp.northwind.internal`) · **Rights:** read access to the Security log on DCs (Event Log Readers) · **Time:** 10–20 min
 
@@ -50,4 +50,4 @@ No further lockouts; ticket documents the source machine and the stale credentia
 - `CallerComputer` is empty or an unknown host (possible password-spraying attack → also a security incident)
 - Many accounts are locked at the same time
 
-Related ticket: INC-1001 · Script: [project 03](https://github.com/BigDougCed/03-powershell-ad-automation)
+Related ticket: [INC-1001](https://github.com/BigDougCed/06-helpdesk-ticketing-zammad/blob/main/tickets/INC-1001-account-locked.md) (reproduced in the lab on 2026-12-16: event 4740 pointed to NW-WS-001, cause a stale `cmdkey` entry) · Script: [project 03](https://github.com/BigDougCed/03-powershell-ad-automation) · Full runbook: [RB-AD-01](https://github.com/BigDougCed/02-active-directory-gpo/blob/main/docs/runbooks/RB-AD-01-account-lockout.md)

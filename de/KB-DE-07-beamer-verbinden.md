@@ -29,7 +29,7 @@ Unten rechts auf das **Lautsprechersymbol** klicken → Pfeil **>** → das Ger�
 - Defekte Adapter bitte mit Zettel „defekt" zur IT bringen, nicht zurück in die Box legen
 
 ## Hilfe sofort benötigt?
-Durchwahl **-200**: Bei Terminen mit Kunden kommen wir sofort in den Raum.
+Durchwahl **-100**: Bei Terminen mit Kunden kommen wir sofort in den Raum.
 
 ---
 *Technician notes:* meeting-room kit check every Monday (adapters, HDMI cables, presenter batteries). Related: INC-1015.

@@ -21,7 +21,7 @@
 
 ## Ich HABE geklickt oder Daten eingegeben
 Kein Grund zur Scham: Das kann jedem passieren. **Schnell melden ist das Wichtigste.**
-1. Rufen Sie **sofort** den Service Desk an: Durchwahl **-200** (außerhalb der Geschäftszeiten: IT-Notfallnummer auf der Intranet-Startseite).
+1. Rufen Sie **sofort** den Service Desk an: Durchwahl **-100** (außerhalb der Geschäftszeiten: IT-Notfallnummer auf der Intranet-Startseite).
 2. Sagen Sie uns: Was haben Sie angeklickt? Haben Sie ein Kennwort eingegeben? Wurde eine Datei geöffnet?
 3. Ziehen Sie bei einer geöffneten Datei das **Netzwerkkabel** bzw. schalten Sie **WLAN aus**, aber den PC **nicht ausschalten**.
 4. Wir setzen Ihr Kennwort zurück und prüfen Ihr Konto.

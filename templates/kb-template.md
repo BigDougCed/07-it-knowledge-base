@@ -16,7 +16,7 @@ One or two sentences, how the user would describe it. Error message as text (so 
 2. …
 
 ## Hat es nicht geklappt? / Didn't work?
-Erstellen Sie ein Ticket im IT-Portal oder rufen Sie den Service Desk an (Durchwahl **-200**, Mo–Fr 7–17 Uhr). Bitte nennen Sie: Ihren Namen, Ihren PC-Namen (Aufkleber), die Fehlermeldung als Screenshot.
+Erstellen Sie ein Ticket im IT-Portal oder rufen Sie den Service Desk an (Durchwahl **-100**, Mo–Fr 7–17 Uhr). Bitte nennen Sie: Ihren Namen, Ihren PC-Namen (Aufkleber), die Fehlermeldung als Screenshot.
 
 ---
 *Technician notes (internal):* root cause, related tickets, escalation group.

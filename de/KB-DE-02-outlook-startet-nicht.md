@@ -33,7 +33,7 @@ Ihre E-Mails liegen sicher in der Cloud. Öffnen Sie im Browser **outlook.office
 > Ihre E-Mails gehen dabei **nicht verloren**. Ihre **Signatur** müssen Sie eventuell neu einfügen (Datei › Optionen › E-Mail › Signaturen).
 
 ## Hat es nicht geklappt?
-Ticket im IT-Portal oder Durchwahl **-200**. Bitte nennen Sie die genaue Fehlermeldung (Screenshot: **Windows-Taste + Umschalt + S**).
+Ticket im IT-Portal oder Durchwahl **-100**. Bitte nennen Sie die genaue Fehlermeldung (Screenshot: **Windows-Taste + Umschalt + S**).
 
 ---
 *Technician notes:* check Application event log (ID 1000, OUTLOOK.EXE), COM add-ins, OST size. Escalation: 2nd-Level M365 & Endpoint. Related: INC-1002.

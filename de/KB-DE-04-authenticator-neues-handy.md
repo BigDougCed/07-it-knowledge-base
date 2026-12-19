@@ -19,7 +19,7 @@ Richten Sie die App auf dem **neuen** Handy ein, **bevor** Sie das alte Handy zu
 
 ## Fall B: Das alte Handy ist weg, defekt oder schon zurückgesetzt
 Sie können sich nicht selbst helfen. Das ist Absicht, damit Fremde Ihr Konto nicht übernehmen können.
-1. Rufen Sie den Service Desk an: Durchwahl **-200**.
+1. Rufen Sie den Service Desk an: Durchwahl **-100**.
 2. Wir **prüfen Ihre Identität** (Rückruf auf Ihre hinterlegte Nummer).
 3. Sie erhalten einen **befristeten Zugangscode** (1 Stunde gültig) und richten damit das neue Handy wie in Fall A ab Schritt 2 ein.
 

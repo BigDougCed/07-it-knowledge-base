@@ -42,4 +42,4 @@ Ihre Abteilungslaufwerke (z. B. **S:** für den Vertrieb) erscheinen im Explorer
 - Keine Software aus dem Internet installieren → **Unternehmensportal** oder Ticket
 
 ## Hat etwas nicht geklappt?
-IT-Service-Desk: Durchwahl **-200** (Mo–Fr 7–17 Uhr) oder Ticket im IT-Portal. Am ersten Tag kommen wir gerne auch persönlich vorbei.
+IT-Service-Desk: Durchwahl **-100** (Mo–Fr 7–17 Uhr) oder Ticket im IT-Portal. Am ersten Tag kommen wir gerne auch persönlich vorbei.
