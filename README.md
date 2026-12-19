@@ -3,8 +3,8 @@
 <p align="center"><img src="https://img.shields.io/badge/Docs-000000?style=flat-square&logo=markdown&logoColor=white" alt="Docs"> <img src="https://img.shields.io/badge/ITIL_4-4B2C83?style=flat-square" alt="ITIL 4"> <img src="https://img.shields.io/badge/Deutsch-000000?style=flat-square" alt="Deutsch"> <img src="https://img.shields.io/badge/English-012169?style=flat-square" alt="English"></p>
 
 > [!IMPORTANT]
-> **Status: in progress.** The design and documentation are prepared, but this project is not built in my lab yet. I'm adding real results and screenshots as I complete each part (target: December 2026).
-> *DE: In Arbeit – Ergebnisse und Screenshots folgen.*
+> **Status: built in my lab (19 Dec 2026).** All 10 articles are live in the Zammad knowledge base *Northwind IT-Hilfe* and used in ticket replies; see [Lab evidence](#lab-evidence).
+> *DE: Im Lab umgesetzt – alle 10 Artikel in der Zammad-Wissensdatenbank.*
 
 > [!NOTE]
 > **Kurzfassung (DE):** Eine Wissensdatenbank für die fiktive *Northwind Handel GmbH*: **7 Anleitungen für Anwenderinnen und Anwender auf Deutsch** (einfache Sprache, Schritt für Schritt) und **3 technische Runbooks auf Englisch** für den Service Desk. Jeder Artikel ist aus einem echten Ticketmuster aus [Projekt 06](https://github.com/BigDougCed/06-helpdesk-ticketing-zammad) entstanden und folgt einer festen Vorlage.
@@ -30,6 +30,14 @@ Good documentation means fewer repeat tickets (users can help themselves) and fa
 | KB-EN-02 | [Clearing a stuck print queue](en/KB-EN-02-stuck-print-queue.md) | INC-1003 |
 | KB-EN-03 | [BitLocker recovery key lookup (with identity check)](en/KB-EN-03-bitlocker-recovery.md) | INC-1013 |
 
+## Using the knowledge base in Zammad
+| What | How |
+|---|---|
+| Structure | One knowledge base, two categories; visibility is set **per answer** (public, internal, draft), not per category |
+| Import | Rendered article copied from GitHub into the answer editor (keeps lists, bold and tables); technician notes left out of public articles |
+| In a ticket | Type `??` + a search word in the reply editor and pick the answer (text modules use `::`) |
+| One phone number | Service desk extension **-100** in every article, the same as on the [company wallpaper](https://github.com/BigDougCed/02-active-directory-gpo#lab-evidence) |
+
 ## Writing rules I follow
 | Rule | Example |
 |---|---|
@@ -44,8 +52,9 @@ Good documentation means fewer repeat tickets (users can help themselves) and fa
 Template: [`templates/kb-template.md`](templates/kb-template.md)
 
 ## Lab evidence
-- [ ] Articles imported into the Zammad knowledge base (public for end users, internal for runbooks) → `screenshots/zammad-kb.png`
-- [ ] Article linked from a ticket reply → `screenshots/kb-in-ticket.png`
+- [x] Knowledge base *Northwind IT-Hilfe* in Zammad with two categories: **Hilfe für Mitarbeitende** (7 articles, public) and **Service-Desk-Runbooks (intern)** (3 articles, internal) → [screenshot](screenshots/zammad-kb.png) · [runbook category](screenshots/zammad-kb-internal.png)
+- [x] Visibility tested: a visitor (private window, not logged in) sees only *Hilfe für Mitarbeitende* → [screenshot](screenshots/zammad-kb-public.png). Agents see the runbooks, marked *INTERN / UNSICHTBAR: not visible to the public* → [screenshot](screenshots/zammad-kb-agent-view.png). First test looked wrong because the private window was still logged in: test as a real visitor, by typing the `/help/de-de` address in a fresh private window
+- [x] Ticket #21026 (Sabine Weiß, *Laufwerk A: fehlt*): KB-DE-03 inserted into the public reply with the `??` shortcut instead of typing the steps again → [screenshot](screenshots/kb-in-ticket.png)
 
 ## Skills shown
 Technical writing in German and English · end-user communication · runbooks · knowledge management (ITIL) · Zammad knowledge base
