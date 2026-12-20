@@ -10,7 +10,7 @@ Herzlich willkommen bei der Northwind Handel GmbH! Diese Anleitung hilft Ihnen, 
 
 ## Das brauchen Sie
 - Ihren Laptop (mit Netzteil)
-- Ihren **Benutzernamen** (z. B. `anna.schmidt@northwind-lab.onmicrosoft.com`) und das **vorläufige Kennwort**: Beides hat Ihnen Ihre Führungskraft gegeben
+- Ihren **Benutzernamen** (z. B. `anna.schmidt@northwindlabcka.onmicrosoft.com`) und das **vorläufige Kennwort**: Beides hat Ihnen Ihre Führungskraft gegeben
 - Ihr **Smartphone** (dienstlich oder privat)
 
 ## Schritt 1: Laptop einschalten und anmelden
